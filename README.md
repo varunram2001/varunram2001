@@ -67,11 +67,11 @@ Worked on software quality engineering, release validation, performance testing 
 
 ## 📊 GitHub Statistics
 
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=varunram2001&show_icons=true&hide_border=true&theme=default" height="170" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varunram2001&layout=compact&hide_border=true&theme=default" height="170" alt="Most Used Languages" />
+  <img src="images/userstats.svg" width="90%" alt="GitHub Statistics" />
+</div>
 
 </div>
 
