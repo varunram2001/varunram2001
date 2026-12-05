@@ -70,7 +70,7 @@ Worked on software quality engineering, release validation, performance testing 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-  <img src="images/userstats.svg" width="90%" alt="GitHub Statistics" />
+  <img src="images/userstats.svg" width="55%" alt="GitHub Statistics" />
 </div>
 
 </div>
