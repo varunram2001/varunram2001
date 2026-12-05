@@ -28,10 +28,8 @@ I'm passionate about developing intelligent systems at the intersection of **ele
 | Degree | University | Details |
 |---|---|---|
 | M.Sc. Autonomy Technologies | FAU Erlangen-Nürnberg 🇩🇪 | 2026 – Present |
-| B.Tech. ECE (AI & Cybernetics) | VIT Bhopal 🇮🇳 | 2020 – 2024 |
+| B.Tech. ECE (AI & Cybernetics) | VIT Bhopal 🇮🇳 | 2020 – 2024 · 🥈 Silver Medalist · 2nd Rank |
 | BS Data Science and Applications | IIT Madras 🇮🇳 | 2021 – 2025 |
-
-🏅 **VIT Bhopal:** Silver Medalist · 2nd Rank in cohort
 
 ## 💼 Experience
 
@@ -63,7 +61,7 @@ Worked on software quality engineering, release validation, performance testing 
 
 ![My Skills](https://skillicons.dev/icons?i=git,github,vscode,docker&theme=light)
 
-*Currently exploring: MLOps, Generative AI and Kubernetes.*
+*Currently exploring: Zig, ROS2, Generative AI.*
 
 ## 📊 GitHub Statistics
 
