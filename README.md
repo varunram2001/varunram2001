@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Varun Ram S  👋
+# Hi, I'm Varun Ram S 👋
 
 ### M.Sc. Autonomy Technologies | FAU Erlangen-Nürnberg 🇩🇪
 
